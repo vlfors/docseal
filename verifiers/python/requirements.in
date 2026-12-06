@@ -1,2 +1,2 @@
-cryptography>=44
+cryptography>=51.0.0
 pynacl>=1.5
